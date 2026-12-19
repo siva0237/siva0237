@@ -1,4 +1,4 @@
-# Hi there, I'm Siva Pandian M 👋
+# Hi there, I'm Siva  M 👋
 
 > BSc Computer Technology & Blockchain | Class of 2026 | ML Enthusiast
 
